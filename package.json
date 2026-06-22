@@ -1,0 +1,18 @@
+{
+  "name": "pixel-rpg",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "gen:atlas": "node scripts/gen-atlas.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@pixi/assets": "^7.4.3",
+    "pixi.js": "^8.19.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16"
+  }
+}
